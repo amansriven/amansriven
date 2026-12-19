@@ -1,12 +1,10 @@
 <p align="center">
-  <img src="./assets/cairn-1.svg" height="30" alt="" />&nbsp;&nbsp;<img src="./assets/cairn-2.svg" height="30" alt="" />&nbsp;&nbsp;<img src="./assets/cairn-3.svg" height="30" alt="" />
+  <img src="./assets/cairn-2.svg" height="64" alt="a small stack of stones" />
 </p>
 
-<h1 align="center">hi, i'm aman!</h1>
+<h1 align="center">aman sriven</h1>
 
-<p align="center">
-  <img src="./assets/cairn-3.svg" height="30" alt="" />&nbsp;&nbsp;<img src="./assets/cairn-1.svg" height="30" alt="" />&nbsp;&nbsp;<img src="./assets/cairn-2.svg" height="30" alt="" />
-</p>
+<p align="center">thanks for stopping by!</p>
 
 ---
 
@@ -24,7 +22,7 @@
   <img src="./assets/cairn-2.svg" height="18" alt="" /> <img src="./assets/cairn-1.svg" height="18" alt="" /> <img src="./assets/cairn-3.svg" height="18" alt="" /> <img src="./assets/cairn-2.svg" height="18" alt="" />
 </p>
 
-i build backend systems and infrastructure, from ai gateways to storage engines, and i like them best when they survive the crash.
+i work on backend systems and infrastructure, from ai gateways to storage engines.
 
 ### <img src="./assets/cairn-1.svg" height="20" alt="" /> where i've worked
 
@@ -38,7 +36,7 @@ i build backend systems and infrastructure, from ai gateways to storage engines,
 ### <img src="./assets/cairn-2.svg" height="20" alt="" /> what i'm on right now
 
 - [**forkpoint**](https://github.com/amansriven/forkpoint): an llm inference server where every generation is a forkable, replayable, crash-safe session
-- **leetman**: a chrome extension that commits every leetcode and neetcode submission to your own repo, no backend
+- [**leetman**](https://chromewebstore.google.com/detail/leetman-neetcode-leetcode/jijenmlldpfgdabnclliehlcaojibfjg): a chrome extension that commits every leetcode and neetcode submission to your own repo, no backend
 - upstream fixes in [envoy gateway](https://github.com/envoyproxy/gateway/pull/10726) and [agent-router](https://github.com/theagentrouter/agent-router/pull/3134)
 
 ### <img src="./assets/cairn-3.svg" height="20" alt="" /> things i've built
@@ -49,7 +47,7 @@ i build backend systems and infrastructure, from ai gateways to storage engines,
 - [**sticky**](https://github.com/amansriven/Sticky): explains in plain english why your mac keeps asking for permissions, and makes them stick; its recorder idles at 0.033% of one cpu core
 - [**roleward**](https://roleward.org): an ai job-search workspace with 50+ users and 275+ mock interviews; user code runs in a lambda sandbox judge
 - [**odyssey**](https://github.com/amansriven/OdysseyDashboard): nine specialist agents triage healthcare claims while plain code makes the decisions; 1st place at the humana hackathon
-- **ahvaan**: an ios and android rsvp app that sends invites over push, whatsapp and sms without exposing anyone's contacts
+- [**ahvaan**](https://apps.apple.com/us/app/ahvaan/id6475946417): an ios and android rsvp app that sends invites over push, whatsapp and sms without exposing anyone's contacts
 
 ### <img src="./assets/cairn-1.svg" height="20" alt="" /> tools i reach for
 
