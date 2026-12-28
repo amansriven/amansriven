@@ -30,8 +30,6 @@ i work on backend systems and infrastructure, from ai gateways to storage engine
 - [**vectoral tech**](https://vectoraltech.com/), founding engineer: billing and reconciliation systems
 - [**jaggaer**](https://www.jaggaer.com/), swe intern: supplier search
 - [**tamu cares lab**](https://www.tamu.edu/), ml researcher: smart contract vulnerability detection
-- **sinn fund**, software developer: backtesting for the aggie investment club
-- **aggie coding club**: live bus tracking for maroon rides
 
 ### <img src="./assets/cairn-2.svg" height="20" alt="" /> what i'm on right now
 
@@ -41,13 +39,13 @@ i work on backend systems and infrastructure, from ai gateways to storage engine
 
 ### <img src="./assets/cairn-3.svg" height="20" alt="" /> things i've built
 
-- [**talus**](https://github.com/amansriven/Talus): a c++20 lsm-tree storage engine; 2.36m random reads/s at p99 2.7 µs, beats leveldb and rocksdb on all six ycsb workloads, no acknowledged write lost across 10,000 `SIGKILL`s
-- [**ledger**](https://github.com/amansriven/Ledger): crash-safe, replayable agent runs for langgraph; 0 duplicate refunds in 10,000 crash-injected runs, vs 182 for stock langgraph
-- [**delta code**](https://deltacode-tau.vercel.app): a github app that turns breaking upstream api changes into sandbox-verified migration prs; matched 95.5% of the lines developers actually changed across 50 held-out repos
-- [**sticky**](https://github.com/amansriven/Sticky): explains in plain english why your mac keeps asking for permissions, and makes them stick; its recorder idles at 0.033% of one cpu core
-- [**roleward**](https://roleward.org): an ai job-search workspace with 50+ users and 275+ mock interviews; user code runs in a lambda sandbox judge
-- [**odyssey**](https://github.com/amansriven/OdysseyDashboard): nine specialist agents triage healthcare claims while plain code makes the decisions; 1st place at the humana hackathon
-- [**ahvaan**](https://apps.apple.com/us/app/ahvaan/id6475946417): an ios and android rsvp app that sends invites over push, whatsapp and sms without exposing anyone's contacts
+- [**talus**](https://github.com/amansriven/Talus): a database storage engine, built from scratch in c++, that keeps saved data safe even if the program crashes
+- [**ledger**](https://github.com/amansriven/Ledger): records everything an ai agent does, so you can replay a run, see what went wrong, and recover from a crash without repeating actions like refunds
+- [**delta code**](https://deltacode-tau.vercel.app): a github app that spots when an outside api your code relies on changes, then writes and tests the fix and opens a pull request
+- [**sticky**](https://github.com/amansriven/Sticky): a mac app that explains in plain english why your mac keeps asking for permissions, and how to make it stop
+- [**roleward**](https://roleward.org): a job-search website for tracking applications, tailoring resumes, and practicing coding and mock interviews with ai
+- [**odyssey**](https://github.com/amansriven/OdysseyDashboard): uses a team of ai agents to sort through denied healthcare claims and explain in plain language what went wrong; won 1st place at the humana hackathon
+- [**ahvaan**](https://apps.apple.com/us/app/ahvaan/id6475946417): an ios and android app for planning events, sending invites, and collecting rsvps while keeping everyone's contacts private
 
 ### <img src="./assets/cairn-1.svg" height="20" alt="" /> tools i reach for
 
